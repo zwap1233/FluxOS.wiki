@@ -1,6 +1,7 @@
 # Welcome
 Welcome to the FluxOS Wiki
 
+# About
 ## What is FluxOS?
 FluxOS is a operating system. At this point in time there is no clear goal to set it apart from other OS's it is just a project to challenge myself.
 
